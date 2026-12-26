@@ -23,7 +23,7 @@
 
 ### اگر مشکلی دیدی
 
-شماره‌ی نسخه پایین صفحه‌ی تنظیمات است. آن را با متن خطا یا یک عکس از صفحه بفرست.
+در تنظیمات، بخش «به‌روزرسانی و گزارش»، دکمه‌ی «کپی گزارش» را بزن و متن را بفرست. لینک کامل، اسم فایل و رمز در آن نیست.
 
 </div>
 
@@ -44,7 +44,7 @@ A download manager for Windows with a Chrome extension. Needs Windows 10 or 11, 
 
 ### If something goes wrong
 
-The version number is at the bottom of the settings page. Send it with the error text or a screenshot.
+In the settings, under Updates and reports, press Copy report and send the text. It has no full links, file names or passwords.
 
 ## Included tools
 
